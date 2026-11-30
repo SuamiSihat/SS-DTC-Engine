@@ -3,7 +3,7 @@
 Run: python -m unittest discover -s tests -v
 Stdlib only, so CI needs no installs. Uses the committed brands/<slug>/brand.json files.
 """
-import json, pathlib, subprocess, sys, tempfile, unittest
+import json, os, pathlib, subprocess, sys, tempfile, unittest
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -14,9 +14,10 @@ def gate(brand, lines, *extra):
     with tempfile.TemporaryDirectory() as d:
         tf = pathlib.Path(d) / "texts.txt"
         tf.write_text("\n".join(lines), encoding="utf-8")
+        env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
         r = subprocess.run([sys.executable, str(ROOT / "scripts" / "check_brand.py"), "--brand", brand,
                             "--texts", str(tf), "--json", *extra],
-                           capture_output=True, text=True, encoding="utf-8")
+                           capture_output=True, text=True, encoding="utf-8", env=env)
     data = json.loads(r.stdout)
     return r.returncode, data
 

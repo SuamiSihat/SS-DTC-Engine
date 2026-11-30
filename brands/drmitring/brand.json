@@ -79,12 +79,12 @@
     "venous leakage"
   ],
   "claims_status": "TBC - no claims guidance supplied; regulatory sign-off pending",
-  "doctor_consent_ref": null,
+  "doctor_consent_ref": "SSH-HR-FRM-001 v1.0, signed 2026-11-22 by Mohd Amiruddin Bin Mohd Nor (Dr Amir). MMC 81989, APC 63033/2027. Part C (video/educational) consented. Original PDF held by HR. Note: Part C commits 'We will not use your name or image to endorse or sell any product'  -- Head of Creative decision 2026-10-16 allows doctor-led DMR ads as educational demonstration; flag for legal review.",
   "doctor_allowed_in_ads": "yes, but only SuamiSihat-appointed doctors (see appointed_doctors). Head of Creative decision, 2026-10-16.",
   "slug": "drmitring",
   "source": "SuamiSihat Design System repo (static/products/<slug>/metadata.json, docs/claims-review/README.md and audit-2026-10-13.md), brand guideline v1.0 PDFs (16 Oct 2026), and live site https://drmitring.com/",
   "gate": {
-    "enforce_doctor_consent": false,
+    "enforce_doctor_consent": true,
     "require_appointed_doctor": true,
     "block_on_banned_terms": true
   },
@@ -130,6 +130,12 @@
       "by": "Head of Creative",
       "decision": "Doctor-led DMR ads allowed, but only with SuamiSihat-appointed doctors. Performance wording allowed. 'Patented', 'clinically proven', 'no side effects', 'andrologically tested' stay screened.",
       "note": "Brand guideline v1.0 and the staff claims review still list doctor use and these claims as pending; the engine prints a standing notice."
+    },
+    {
+      "date": "2026-11-26",
+      "by": "Engine (consent form filing)",
+      "decision": "Dr Amir consent form SSH-HR-FRM-001 v1.0 filed (signed 2026-11-22, PDF). MMC 81989, APC 63033/2027. Part B + Part C consented. enforce_doctor_consent gate enabled.",
+      "flag": "Part C commits: 'We will not use your name or image to endorse or sell any product.' Head of Creative decision 2026-10-16 allows doctor-led DMR ads. Legal review recommended to confirm educational-demonstration framing satisfies this commitment."
     }
   ],
   "standing_notice": "DMR decision log 2026-10-16: doctor-led ads allowed for SuamiSihat-appointed doctors only; performance wording allowed. The brand guideline v1.0 and staff claims review still list these as pending."

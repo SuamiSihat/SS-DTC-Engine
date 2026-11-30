@@ -83,7 +83,7 @@
     "ss clinic boleh bantu"
   ],
   "claims_status": "Sign-off by SS Clinic (brand owner) for each batch before posting. Recorded by Head of Creative, 2026-11-03.",
-  "doctor_consent_ref": "Dr Rak: consent given, confirmed by Head of Creative (Muhammad Harussani) 2026-11-03. File the written note with SS Clinic.",
+  "doctor_consent_ref": "SSH-HR-FRM-001 v1.0. Dr Rak (Rakesh A/L Subbiah): MMC 51375, APC 9601/2027, signed PDF received. Dr Zakwan (Zakwan Arif Bin Muhammad): MMC 94007, APC 58627/2027, DOCX only  -- do NOT use in videos until signed PDF is filed. See brands/doctors.json for full registry.",
   "doctor_allowed_in_ads": "yes, in Educational mode only: real SS Clinic doctor, organic educational posts, identified with a lower third (name and title), no clinic CTA. Never in clinic advertisements (KOL ad mode). Head of Creative decisions 2026-10-16 and 2026-10-21.",
   "slug": "ssclinic",
   "source": "SuamiSihat Design System repo (static/products/<slug>/metadata.json, docs/claims-review/README.md and audit-2026-10-13.md), brand guideline v1.0 PDFs (16 Oct 2026), and live site https://suamisihat.clinic/",
@@ -100,9 +100,13 @@
     "Caution on live-site copy (suamisihat.clinic): do not copy website superlatives ('The Only Men's Health Clinic...'), competitor comparisons ('While other clinics push...'), review counts or assessment CTAs into Educational doctor videos."
   ],
   "appointed_doctors": [
-    "Dr Rak"
+    "Dr Rak",
+    "Dr Zakwan"
   ],
-  "doctor_lower_third": "Dr Rak, Men's Health Doctor",
+  "doctor_lower_third": {
+    "Dr Rak": "Dr Rak, Men's Health Doctor",
+    "Dr Zakwan": "Dr Zakwan, Men's Health Doctor"
+  },
   "decision_log": [
     {
       "date": "2026-10-16",
@@ -129,9 +133,15 @@
       "decided_by": "Head of Creative (Muhammad Harussani Adul Manap)",
       "decision": "Confirmed acceptable for SS Clinic Educational videos: (1) SS Clinic logo on the end card / posting from the clinic page; (2) lower third 'Dr Rak, Men's Health Doctor'.",
       "unchanged": "Still no clinic CTA, offer, testimonial or proof in Educational mode."
+    },
+    {
+      "date": "2026-11-26",
+      "decided_by": "Engine (consent form filing)",
+      "decision": "Consent forms filed for three doctors. Dr Rak (Rakesh A/L Subbiah): SSH-HR-FRM-001 signed PDF, MMC 51375, APC 9601/2027  -- cleared for Educational videos. Dr Zakwan (Zakwan Arif Bin Muhammad): SSH-HR-FRM-001 DOCX only, MMC 94007, APC 58627/2027, Kota Bharu branch  -- NOT cleared for video until signed PDF received. Dr Amir (Mohd Amiruddin Bin Mohd Nor): SSH-HR-FRM-001 signed PDF, MMC 81989, APC 63033/2027  -- appointed for DMR, also available for SS Clinic Educational.",
+      "open": "Dr Zakwan: get signed PDF. Dr Amir in SS Clinic: add to SS Clinic appointed_doctors if Head of Creative approves."
     }
   ],
-  "standing_notice": "SS Clinic decision log 2026-10-21: Educational mode (default) = real doctor, no clinic CTA, no offer or testimonial. KOL ad mode = KOL only, KKLIU number per posting. Dr Rak consent confirmed and claims signed off by SS Clinic per batch (2026-11-03).",
+  "standing_notice": "SS Clinic decision log 2026-10-21: Educational mode (default) = real doctor, no clinic CTA, no offer or testimonial. KOL ad mode = KOL only, KKLIU number per posting. Consent forms: Dr Rak (signed PDF), Dr Zakwan (DOCX only \u2014 not cleared for video). Claims signed off by SS Clinic per batch.",
   "end_card_line": "Educational mode: neutral close only (no clinic CTA). KOL ad mode: wording as approved in the KKLIU application. 'Kami Check & Rawat' retired for doctor videos 2026-10-21.",
   "logo_files": {
     "on_light_background": "design-system/logos/logo_ssc_primary_light.svg (navy and light blue)",

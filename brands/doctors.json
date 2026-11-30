@@ -1,0 +1,63 @@
+{
+  "registry_version": "2026-11-26",
+  "consent_form": "SSH-HR-FRM-001 v1.0 (November 2026)",
+  "note": "Professional credentials (MMC, APC) are public record. IC numbers and home addresses are NOT stored here -- they stay in the signed consent forms held by HR. This file records what the engine needs to verify doctor eligibility.",
+  "doctors": [
+    {
+      "display_name": "Dr Amir",
+      "full_name": "Mohd Amiruddin Bin Mohd Nor",
+      "mmc_registration": 81989,
+      "apc_number": "63033/2027",
+      "apc_expiry": "2027-12-31",
+      "qualification": "Doctor of Medicine (Charles University in Prague, May 2014)",
+      "full_registration_date": "2019-04-15",
+      "branch": "Subang Jaya",
+      "consent_form_ref": "SSH-HR-FRM-001, signed 2026-11-22",
+      "consent_part_b": true,
+      "consent_part_c": true,
+      "consent_format": "PDF (signed)",
+      "profile_photo": true,
+      "appointed_for": ["drmitring", "ssclinic"],
+      "flags": [
+        "Part C commitment: 'We will not use your name or image to endorse or sell any product.' DMR product ads with Dr Amir need separate confirmation that this is educational demonstration, not product endorsement. Head of Creative decision 2026-10-16 allows it -- flag for legal review."
+      ]
+    },
+    {
+      "display_name": "Dr Rak",
+      "full_name": "Rakesh A/L Subbiah",
+      "mmc_registration": 51375,
+      "apc_number": "9601/2027",
+      "apc_expiry": "2027-12-31",
+      "qualification": "Bachelor of Medicine and Bachelor of Obstetrics (National University, July 2009)",
+      "full_registration_date": "2011-05-14",
+      "branch": "Subang Jaya",
+      "consent_form_ref": "SSH-HR-FRM-001, PDF received",
+      "consent_part_b": true,
+      "consent_part_c": true,
+      "consent_format": "PDF",
+      "profile_photo": false,
+      "appointed_for": ["ssclinic"],
+      "flags": []
+    },
+    {
+      "display_name": "Dr Zakwan",
+      "full_name": "Zakwan Arif Bin Muhammad",
+      "mmc_registration": 94007,
+      "apc_number": "58627/2027",
+      "apc_expiry": "2027-12-31",
+      "qualification": "Medical degree (full registration 2021-07-23)",
+      "full_registration_date": "2021-07-23",
+      "branch": "Kota Bharu",
+      "consent_form_ref": "SSH-HR-FRM-001, DOCX received (not signed PDF)",
+      "consent_part_b": null,
+      "consent_part_c": null,
+      "consent_format": "DOCX (unsigned -- needs signed PDF before use in videos)",
+      "profile_photo": true,
+      "additional_certs": ["Androcourse 2025 Certificate of Completion"],
+      "appointed_for": ["ssclinic"],
+      "flags": [
+        "Consent form is DOCX, not signed PDF. Do NOT use Dr Zakwan in any video until a signed PDF is received and this record is updated."
+      ]
+    }
+  ]
+}
