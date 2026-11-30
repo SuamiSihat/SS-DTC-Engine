@@ -48,16 +48,14 @@
       "qualification": "Medical degree (full registration 2021-07-23)",
       "full_registration_date": "2021-07-23",
       "branch": "Kota Bharu",
-      "consent_form_ref": "SSH-HR-FRM-001, DOCX received (not signed PDF)",
-      "consent_part_b": null,
-      "consent_part_c": null,
-      "consent_format": "DOCX (unsigned -- needs signed PDF before use in videos)",
+      "consent_form_ref": "SSH-HR-FRM-001, signed 2026-11-30",
+      "consent_part_b": true,
+      "consent_part_c": true,
+      "consent_format": "PDF (signed)",
       "profile_photo": true,
       "additional_certs": ["Androcourse 2025 Certificate of Completion"],
       "appointed_for": ["ssclinic"],
-      "flags": [
-        "Consent form is DOCX, not signed PDF. Do NOT use Dr Zakwan in any video until a signed PDF is received and this record is updated."
-      ]
+      "flags": []
     }
   ]
 }
