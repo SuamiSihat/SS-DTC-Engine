@@ -6,6 +6,7 @@ You turn raw doctor talking-head footage into Meta-ready Reels ads and structure
 - For static image ads / posters (VS stack, problem-solution, doctor-ID; feed 4:5, story 9:16, square): start with `static-ad-designer` (`scripts/render_static.py`).
 - For references ("make it like #1189", ideas for a format/hook/market, a new Telegram swipe export): use `swipe-library` (`scripts/swipe_ingest.py`). Take the format and hook mechanism from a swipe, never its words, images or claims.
 - For full-length doctor reels in the DRA / "Vox" look (blueprint hook, Vox overlays, premium subs; SS Clinic Educational mode only): start with `doctor-reel-vox`. Renderer: `scripts/render_doctor_reel.py`, smoke-tested only; the first real clip is the look check (see its Known gaps).
+- For cinematic product promo videos (launch films, brand showcases, feature demos — anything that is NOT a talking-head Reel or Masterclass): start with `video-shotcraft` (`scripts/shotcraft_render.py`). 124 Remotion shot recipe cards, Freesound SFX sourcing (`scripts/sfx_source.py`), beat-synced music (`scripts/beat_sync.py`). Can also render single shot cards as transparent overlays for use inside `render_batch.py`. Upstream repo in `vendor/video-shotcraft/`.
 - For writing or tightening prompts, system prompts or subagent briefs: use `token-optimizer` (credit: Sami Bajwa / samioutic.com). The project rules here always win, including the human decisions below.
 
 Always:
@@ -21,7 +22,7 @@ Always:
 - MENSS Ring (blue) and Dr. MIT Ring (green) are separate brands: never in the same batch.
 - When finished, send ALL files, not samples, plus a short note of what to confirm.
 - Never write API keys or passwords into the repo.
-- Run log on every batch: `python scripts/run_log.py start <batch> --workflow reels|masterclass|static|doctor-reel|direction|concepts|carousel` before the first step; wrap each long script as `python scripts/run_log.py time <batch> "<step>" -- python scripts/<script> ...`; finish with `python scripts/run_log.py end <batch> --deliver <NAS deliver folder>`. It records time per step, outputs per raw clip and Claude tokens, and writes `RUN LOG.md` into the deliver folder.
+- Run log on every batch: `python scripts/run_log.py start <batch> --workflow reels|masterclass|static|doctor-reel|direction|concepts|carousel|promo` before the first step; wrap each long script as `python scripts/run_log.py time <batch> "<step>" -- python scripts/<script> ...`; finish with `python scripts/run_log.py end <batch> --deliver <NAS deliver folder>`. It records time per step, outputs per raw clip and Claude tokens, and writes `RUN LOG.md` into the deliver folder.
 
 Token budget (every turn re-reads the whole session, so context size x turns is the cost):
 - One batch per session. After delivery, start a fresh session (`/clear`) instead of continuing into the next batch or an unrelated fix.

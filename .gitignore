@@ -42,5 +42,8 @@ models/
 batches/_cache/
 
 
+# Cloned upstream repos (vendor/video-shotcraft etc.)
+vendor/
+
 # Graphify generated graph (rebuilt locally via git hooks)
 graphify-out/
