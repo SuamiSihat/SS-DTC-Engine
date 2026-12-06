@@ -41,3 +41,6 @@ models/
 # Rasterised logo cache (scripts/render_static.py)
 batches/_cache/
 
+
+# Graphify generated graph (rebuilt locally via git hooks)
+graphify-out/
